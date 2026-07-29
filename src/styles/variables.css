@@ -1,0 +1,46 @@
+/* ========== 颜色变量 ========== */
+:root {
+  /* 主题色 */
+  --primary-color: #ea669d;
+  --primary-light: #30a3e1;
+  --primary-gradient: linear-gradient(135deg, #ea669d 0%, #30a3e1 100%);
+
+  /* 语义色 */
+  --success-color: #52c41a;
+  --warning-color: #fa8c16;
+  --danger-color: #f5222d;
+  --info-color: #1890ff;
+
+  /* 文字色 */
+  --text-primary: #333;
+  --text-secondary: #666;
+  --text-tertiary: #999;
+
+  /* 背景色 */
+  --bg-page: #f5f7fa;
+  --bg-card: #ffffff;
+  --bg-hover: #f5f7fa;
+
+  /* 边框色 */
+  --border-color: #e8e8e8;
+  --border-light: #f0f0f0;
+
+  /* 阴影 */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+  /* 圆角 */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* 间距 */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* 过渡 */
+  --transition-base: all 0.2s ease;
+}
